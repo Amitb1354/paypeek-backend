@@ -6,7 +6,7 @@ import { supabase } from './supabase.js'
 const app  = express()
 const PORT = process.env.PORT || 4000
 
-app.use(cors({ origin: [process.env.FRONTEND_URL || 'http://localhost:5173', 'https://paypeek.co'] }))
+app.use(cors())
 app.use(express.json())
 
 // ─── Validation helpers ───────────────────────────────────────────
